@@ -2,6 +2,8 @@
 
 Antarmuka web SIGAP untuk admin dan pimpinan: dashboard, absensi, LKH, dan penilaian kinerja.
 
+![Halaman masuk admin](docs/sigapadm.png)
+
 ## Kegunaan
 
 - Dashboard ringkas per peran.
